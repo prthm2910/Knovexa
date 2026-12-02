@@ -1,0 +1,7 @@
+* Engineered a LangGraph multi-agent orchestration state machine using SQLGlot to capture text-to-SQL failure traces and implement automated self-healing with two retries.
+
+* Built an asynchronous FastAPI DLP gateway with Microsoft Presidio for runtime PII detection and masking, achieving 50–100ms latency.
+
+* Developed an enterprise HRMS reference architecture across 8 decoupled Django applications, reducing boilerplate logic by 40%.
+
+* Designed a reusable BaseTemplateModel for UUID-based entity mapping, automated auditing, and soft deletion across a 12-table PostgreSQL database.
